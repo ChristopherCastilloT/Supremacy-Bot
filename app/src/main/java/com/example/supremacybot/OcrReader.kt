@@ -1,8 +1,11 @@
 package com.example.supremacybot
-
-import android.content.Context
 import android.graphics.Bitmap
-
-class OcrReader(private val context: Context) {
-    // Lógica para procesar imágenes y extraer texto
+import com.google.mlkit.vision.common.InputImage
+import com.google.mlkit.vision.text.TextRecognition
+import com.google.mlkit.vision.text.latin.TextRecognizerOptions
+import kotlin.coroutines.resume
+import kotlin.coroutines.resumeWithException
+import kotlin.coroutines.suspendCancellableCoroutine
+class OcrReader {
+private val recognizer = TextRecognition.getClient(TextRecognizerOptions.DEFAULT_OPTIONS)
 }
